@@ -1,0 +1,31 @@
+
+body {
+    background-color: lightyellow;
+    color: maroon;
+    font-family: Cambria;
+    margin: 30px;
+    padding: 10px;
+}
+
+h1 {
+    text-align: center;
+    background-color: maroon;
+    color: white;
+    padding: 20px;
+}
+
+h2 {
+    color: darkgreen;
+}
+
+h3 {
+    color: brown;
+}
+
+p {
+    font-size: 18px;
+}
+
+li {
+    font-size: 18px;
+}
